@@ -1,0 +1,27 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  "project_id": "deutsch-mit-anita-phase3",
+  "api": { "enabled": true, "port": 58321, "schemas": ["api"], "extra_search_path": ["extensions"], "max_rows": 1000 },
+  "db": { "port": 58322, "shadow_port": 58320, "major_version": 17, "seed": { "enabled": false } },
+  "realtime": { "enabled": false },
+  "studio": { "enabled": false, "port": 58323 },
+  "local_smtp": { "enabled": true, "port": 58324 },
+  "storage": { "enabled": true, "file_size_limit": "2MB" },
+  "auth": {
+    "enabled": true,
+    "site_url": "http://127.0.0.1:3000",
+    "additional_redirect_urls": ["http://127.0.0.1:3000/admin/callback", "http://127.0.0.1:55330/admin/callback"],
+    "enable_signup": false,
+    "minimum_password_length": 12,
+    "email": {
+      "enabled": true,
+      "enable_confirmations": true,
+      "template": {
+        "invite": { "subject": "Einladung zur Kursverwaltung", "content_path": "./supabase/templates/invite.html" },
+        "recovery": { "subject": "Passwort zurücksetzen", "content_path": "./supabase/templates/recovery.html" }
+      }
+    }
+  },
+  "edge_runtime": { "enabled": false },
+  "analytics": { "enabled": false }
+}

@@ -1,0 +1,1 @@
+export { id, slug, requestStatus, adminQuery, courseInput, groupInput, requestChange, expectedVersion, teacherInput, contactInput, registrationInput, loginInput, forgotInput, resetInput } from '#shared/platform-schema'
